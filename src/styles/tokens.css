@@ -1,0 +1,55 @@
+:root {
+  /* === PeerSpot Exact Brand Color System === */
+  --ps-yellow: #ffd700;
+  --ps-yellow-bright: #ffe768;
+  --ps-yellow-mid: #ffea65;
+  --ps-cream: #fff6c7;
+  --ps-yellow-soft: #fff3b6;
+  --ps-paper: #f6f6f3;
+  --ps-track: #f1f1ec;
+  --ps-white: #ffffff;
+  --ps-ink: #111111;
+  --ps-ink-deep: #08090d;
+  --ps-ink-soft: #222222;
+  --ps-muted: #4b4b4b;
+  --ps-subtle: #666666;
+  --ps-footer-link: #d9d9d9;
+
+  /* PeerSpot Secondary Semantic Accents (used sparingly for channel pills) */
+  --ps-blue: #1833fe;
+  --ps-red: #f85936;
+  --ps-sky: #3ca1ff;
+
+  /* === Exact PeerSpot Typography === */
+  --font-sans: 'Lato', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-serif: 'Martel', Georgia, 'Times New Roman', serif;
+
+  /* === Brutalist Borders & Hard Offset Shadows === */
+  --border-thin: 1.5px solid var(--ps-ink);
+  --border-std: 2px solid var(--ps-ink);
+  --border-thick: 2.5px solid var(--ps-ink);
+
+  --shadow-xs: 3px 3px 0 var(--ps-ink);
+  --shadow-sm: 4px 4px 0 var(--ps-ink);
+  --shadow-btn: 5px 5px 0 var(--ps-ink);
+  --shadow-md: 7px 7px 0 var(--ps-ink);
+  --shadow-lg: 8px 8px 0 var(--ps-ink);
+  --shadow-hover: 11px 11px 0 var(--ps-ink);
+  --shadow-yellow-lg: 12px 12px 0 var(--ps-yellow);
+  --shadow-yellow-sm: 5px 5px 0 var(--ps-yellow);
+  --shadow-white-btn: 5px 5px 0 var(--ps-white);
+
+  /* === Radii (PeerSpot Playful Neo-Brutalism) === */
+  --radius-sm: 10px;
+  --radius-btn: 12px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  /* === Layout & Spacing === */
+  --container-max: 1240px;
+  --gutter: clamp(1rem, 3vw, 2rem);
+  --section-py: clamp(3.5rem, 6vw, 5.25rem);
+  --nav-height: 74px;
+}

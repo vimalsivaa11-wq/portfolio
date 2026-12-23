@@ -1,0 +1,417 @@
+{
+  "profile_480": {
+    "src": "/images/profile/vimalsiva-480.webp",
+    "width": 480,
+    "height": 616
+  },
+  "profile_800": {
+    "src": "/images/profile/vimalsiva-800.webp",
+    "width": 800,
+    "height": 1027
+  },
+  "client_1": {
+    "src": "/images/clients/client-1.webp",
+    "width": 420,
+    "height": 130
+  },
+  "client_2": {
+    "src": "/images/clients/client-2.webp",
+    "width": 420,
+    "height": 137
+  },
+  "client_3": {
+    "src": "/images/clients/client-3.webp",
+    "width": 420,
+    "height": 79
+  },
+  "client_4": {
+    "src": "/images/clients/client-4.webp",
+    "width": 420,
+    "height": 140
+  },
+  "client_5": {
+    "src": "/images/clients/client-5.webp",
+    "width": 420,
+    "height": 186
+  },
+  "client_6": {
+    "src": "/images/clients/client-6.webp",
+    "width": 420,
+    "height": 134
+  },
+  "client_7": {
+    "src": "/images/clients/client-7.webp",
+    "width": 420,
+    "height": 165
+  },
+  "client_8": {
+    "src": "/images/clients/client-8.webp",
+    "width": 420,
+    "height": 64
+  },
+  "client_10": {
+    "src": "/images/clients/client-10.webp",
+    "width": 420,
+    "height": 78
+  },
+  "client_11": {
+    "src": "/images/clients/client-11.webp",
+    "width": 420,
+    "height": 116
+  },
+  "client_12": {
+    "src": "/images/clients/client-12.webp",
+    "width": 420,
+    "height": 206
+  },
+  "client_13": {
+    "src": "/images/clients/client-13.webp",
+    "width": 269,
+    "height": 260
+  },
+  "client_14": {
+    "src": "/images/clients/client-14.webp",
+    "width": 419,
+    "height": 260
+  },
+  "client_15": {
+    "src": "/images/clients/client-15.webp",
+    "width": 420,
+    "height": 94
+  },
+  "client_16": {
+    "src": "/images/clients/client-16.webp",
+    "width": 242,
+    "height": 260
+  },
+  "client_17": {
+    "src": "/images/clients/client-17.webp",
+    "width": 202,
+    "height": 260
+  },
+  "seo_solar-ireland": {
+    "src": "/images/seo/solar-ireland.webp",
+    "width": 760,
+    "height": 501
+  },
+  "seo_solar-ireland_full": {
+    "src": "/images/seo/solar-ireland-full.webp",
+    "width": 1300,
+    "height": 857
+  },
+  "seo_self-publishing": {
+    "src": "/images/seo/self-publishing.webp",
+    "width": 760,
+    "height": 469
+  },
+  "seo_self-publishing_full": {
+    "src": "/images/seo/self-publishing-full.webp",
+    "width": 1300,
+    "height": 802
+  },
+  "seo_tiles-dublin": {
+    "src": "/images/seo/tiles-dublin.webp",
+    "width": 760,
+    "height": 506
+  },
+  "seo_tiles-dublin_full": {
+    "src": "/images/seo/tiles-dublin-full.webp",
+    "width": 1300,
+    "height": 866
+  },
+  "meta_real-estate-plots": {
+    "src": "/images/meta/real-estate-plots.webp",
+    "width": 720,
+    "height": 396
+  },
+  "meta_real-estate-plots_full": {
+    "src": "/images/meta/real-estate-plots-full.webp",
+    "width": 1280,
+    "height": 704
+  },
+  "meta_political-1": {
+    "src": "/images/meta/political-1.webp",
+    "width": 720,
+    "height": 390
+  },
+  "meta_political-1_full": {
+    "src": "/images/meta/political-1-full.webp",
+    "width": 1151,
+    "height": 623
+  },
+  "meta_political-2": {
+    "src": "/images/meta/political-2.webp",
+    "width": 720,
+    "height": 381
+  },
+  "meta_political-2_full": {
+    "src": "/images/meta/political-2-full.webp",
+    "width": 1110,
+    "height": 587
+  },
+  "meta_political-3": {
+    "src": "/images/meta/political-3.webp",
+    "width": 720,
+    "height": 364
+  },
+  "meta_political-3_full": {
+    "src": "/images/meta/political-3-full.webp",
+    "width": 1113,
+    "height": 563
+  },
+  "meta_self-publishing-leads": {
+    "src": "/images/meta/self-publishing-leads.webp",
+    "width": 720,
+    "height": 405
+  },
+  "meta_self-publishing-leads_full": {
+    "src": "/images/meta/self-publishing-leads-full.webp",
+    "width": 1098,
+    "height": 618
+  },
+  "meta_baby-cradle": {
+    "src": "/images/meta/baby-cradle.webp",
+    "width": 720,
+    "height": 398
+  },
+  "meta_baby-cradle_full": {
+    "src": "/images/meta/baby-cradle-full.webp",
+    "width": 1110,
+    "height": 613
+  },
+  "meta_yarn-b2b": {
+    "src": "/images/meta/yarn-b2b.webp",
+    "width": 720,
+    "height": 381
+  },
+  "meta_yarn-b2b_full": {
+    "src": "/images/meta/yarn-b2b-full.webp",
+    "width": 1151,
+    "height": 609
+  },
+  "meta_edtech-franchise": {
+    "src": "/images/meta/edtech-franchise.webp",
+    "width": 720,
+    "height": 406
+  },
+  "meta_edtech-franchise_full": {
+    "src": "/images/meta/edtech-franchise-full.webp",
+    "width": 1106,
+    "height": 624
+  },
+  "meta_wedding-photo": {
+    "src": "/images/meta/wedding-photo.webp",
+    "width": 720,
+    "height": 400
+  },
+  "meta_wedding-photo_full": {
+    "src": "/images/meta/wedding-photo-full.webp",
+    "width": 1280,
+    "height": 712
+  },
+  "meta_premium-home": {
+    "src": "/images/meta/premium-home.webp",
+    "width": 720,
+    "height": 405
+  },
+  "meta_premium-home_full": {
+    "src": "/images/meta/premium-home-full.webp",
+    "width": 1280,
+    "height": 721
+  },
+  "meta_interior-design": {
+    "src": "/images/meta/interior-design.webp",
+    "width": 720,
+    "height": 415
+  },
+  "meta_interior-design_full": {
+    "src": "/images/meta/interior-design-full.webp",
+    "width": 1280,
+    "height": 737
+  },
+  "google_clinic-youtube": {
+    "src": "/images/google/clinic-youtube.webp",
+    "width": 760,
+    "height": 311
+  },
+  "google_clinic-youtube_full": {
+    "src": "/images/google/clinic-youtube-full.webp",
+    "width": 1280,
+    "height": 523
+  },
+  "google_premium-salon": {
+    "src": "/images/google/premium-salon.webp",
+    "width": 760,
+    "height": 329
+  },
+  "google_premium-salon_full": {
+    "src": "/images/google/premium-salon-full.webp",
+    "width": 1019,
+    "height": 441
+  },
+  "google_spa-wellness": {
+    "src": "/images/google/spa-wellness.webp",
+    "width": 760,
+    "height": 281
+  },
+  "google_spa-wellness_full": {
+    "src": "/images/google/spa-wellness-full.webp",
+    "width": 1012,
+    "height": 374
+  },
+  "google_college-admission": {
+    "src": "/images/google/college-admission.webp",
+    "width": 760,
+    "height": 459
+  },
+  "google_college-admission_full": {
+    "src": "/images/google/college-admission-full.webp",
+    "width": 770,
+    "height": 465
+  },
+  "social_dhazel-cafe": {
+    "src": "/images/social/dhazel-cafe.webp",
+    "width": 420,
+    "height": 844
+  },
+  "social_dhazel-cafe_full": {
+    "src": "/images/social/dhazel-cafe-full.webp",
+    "width": 720,
+    "height": 1446
+  },
+  "social_dr-prema": {
+    "src": "/images/social/dr-prema.webp",
+    "width": 420,
+    "height": 836
+  },
+  "social_dr-prema_full": {
+    "src": "/images/social/dr-prema-full.webp",
+    "width": 720,
+    "height": 1433
+  },
+  "social_dr-hafees": {
+    "src": "/images/social/dr-hafees.webp",
+    "width": 420,
+    "height": 855
+  },
+  "social_dr-hafees_full": {
+    "src": "/images/social/dr-hafees-full.webp",
+    "width": 720,
+    "height": 1466
+  },
+  "testimonial_benazir": {
+    "src": "/images/testimonials/benazir-avatar.webp",
+    "width": 144,
+    "height": 144
+  },
+  "testimonial_althaf": {
+    "src": "/images/testimonials/althaf-avatar.webp",
+    "width": 144,
+    "height": 144
+  },
+  "testimonial_rahul": {
+    "src": "/images/testimonials/rahul-avatar.webp",
+    "width": 144,
+    "height": 144
+  },
+  "client_18": {
+    "src": "/images/clients/client-18.webp",
+    "width": 258,
+    "height": 260
+  },
+  "client_19": {
+    "src": "/images/clients/client-19.webp",
+    "width": 420,
+    "height": 167
+  },
+  "poster_benkqin-diwali": {
+    "src": "/images/posters/benkqin-diwali.webp",
+    "width": 540,
+    "height": 675
+  },
+  "poster_benkqin-diwali_full": {
+    "src": "/images/posters/benkqin-diwali-full.webp",
+    "width": 1080,
+    "height": 1350
+  },
+  "poster_dhazel-pizza": {
+    "src": "/images/posters/dhazel-pizza.webp",
+    "width": 540,
+    "height": 716
+  },
+  "poster_dhazel-pizza_full": {
+    "src": "/images/posters/dhazel-pizza-full.webp",
+    "width": 1080,
+    "height": 1432
+  },
+  "poster_anandas-trending": {
+    "src": "/images/posters/anandas-trending.webp",
+    "width": 540,
+    "height": 675
+  },
+  "poster_anandas-trending_full": {
+    "src": "/images/posters/anandas-trending-full.webp",
+    "width": 1080,
+    "height": 1350
+  },
+  "poster_dbenz-christmas": {
+    "src": "/images/posters/dbenz-christmas.webp",
+    "width": 540,
+    "height": 675
+  },
+  "poster_dbenz-christmas_full": {
+    "src": "/images/posters/dbenz-christmas-full.webp",
+    "width": 1080,
+    "height": 1350
+  },
+  "poster_freshcane-spiderman": {
+    "src": "/images/posters/freshcane-spiderman.webp",
+    "width": 540,
+    "height": 675
+  },
+  "poster_freshcane-spiderman_full": {
+    "src": "/images/posters/freshcane-spiderman-full.webp",
+    "width": 1080,
+    "height": 1350
+  },
+  "poster_prettyfancy-expo": {
+    "src": "/images/posters/prettyfancy-expo.webp",
+    "width": 540,
+    "height": 680
+  },
+  "poster_prettyfancy-expo_full": {
+    "src": "/images/posters/prettyfancy-expo-full.webp",
+    "width": 1080,
+    "height": 1359
+  },
+  "poster_dhazel-christmas": {
+    "src": "/images/posters/dhazel-christmas.webp",
+    "width": 540,
+    "height": 720
+  },
+  "poster_dhazel-christmas_full": {
+    "src": "/images/posters/dhazel-christmas-full.webp",
+    "width": 1080,
+    "height": 1440
+  },
+  "poster_anandas-purataasi": {
+    "src": "/images/posters/anandas-purataasi.webp",
+    "width": 540,
+    "height": 680
+  },
+  "poster_anandas-purataasi_full": {
+    "src": "/images/posters/anandas-purataasi-full.webp",
+    "width": 1080,
+    "height": 1359
+  },
+  "poster_latha-expo": {
+    "src": "/images/posters/latha-expo.webp",
+    "width": 540,
+    "height": 664
+  },
+  "poster_latha-expo_full": {
+    "src": "/images/posters/latha-expo-full.webp",
+    "width": 1080,
+    "height": 1328
+  }
+}
